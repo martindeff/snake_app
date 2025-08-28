@@ -1,0 +1,56 @@
+/* Основные стили для мини‑приложения */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  height: 100%;
+  background-color: var(--bg-color, #ffffff);
+  color: var(--text-color, #222222);
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 1rem;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+#gameCanvas {
+  border: 2px solid var(--accent-color, #0088cc);
+  background-color: var(--canvas-bg, #f2f2f2);
+}
+
+#scoreContainer {
+  margin-top: 0.75rem;
+  font-size: 1.2rem;
+}
+
+#restartButton {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: var(--accent-color, #0088cc);
+  color: #ffffff;
+}
+
+/* Скрывает кнопку, когда установлен атрибут hidden */
+button[hidden] {
+  display: none;
+}
+
+#restartButton:hover {
+  filter: brightness(0.9);
+}

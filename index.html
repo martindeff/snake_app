@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Игра Змейка для Telegram</title>
+    <!-- Подключаем стандартный API Telegram WebApp -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Змейка</h1>
+      <!-- Игровое поле -->
+      <canvas id="gameCanvas" width="300" height="300"></canvas>
+      <!-- Счёт -->
+      <div id="scoreContainer">Счёт: <span id="score">0</span></div>
+      <!-- Кнопка перезапуска -->
+      <button id="restartButton" hidden>Начать заново</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
